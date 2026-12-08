@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Columbus Coffee – The Cozy Eatery | Punjagutta, Hyderabad</title>
+  <meta name="description" content="Columbus Coffee – The Cozy Eatery in Punjagutta, Hyderabad. Warmly lit cafe, private disturbance-free Vibe Room & Cozy Hub, global multi-cuisine menu, open 9 AM to Midnight." />
+
+  <!-- Google Fonts: Fraunces (Editorial Display), Plus Jakarta Sans (Clean Geometric Body), Silkscreen (Cozy Pixel-Art Accent) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#1C1410',
+            roast: '#4E2412',
+            cream: '#FAF6F0',
+            sand: '#F2EAE0',
+            oat: '#E8DDD0',
+            terracotta: '#B8501C',
+            amberwarm: '#D97724',
+            sage: '#4E5D46',
+            charcoal: '#2A211C',
+            stone: '#6F6259'
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            pixel: ['Silkscreen', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- ==========================================================================
+       PERSISTENT TOP NAVIGATION BAR (SLIM 68px, TRANSPARENT ON HERO, FROSTED ON SCROLL)
+       ========================================================================== -->
+  <header id="main-navbar" class="fixed top-0 left-0 right-0 z-50 h-[68px] transition-all duration-300 text-white">
+    <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- Left: Columbus Coffee Logo (Navigates to Home) -->
+      <a href="index.html" data-route="home" class="flex items-center gap-2.5 group focus:outline-none" aria-label="Columbus Coffee Home">
+        <!-- REPLACE WITH: <img src="assets/logo-horizontal.png" alt="Columbus Coffee - The Cozy Eatery" class="h-11 w-auto rounded-full" data-logo-horizontal> -->
+        <div data-logo-horizontal class="flex items-center bg-[#F3DFC8] text-[#4E2412] px-3 py-1 rounded-full shadow-sm border border-[#4E2412]/15 transition-transform duration-300 group-hover:scale-[1.03]">
+          <!-- Inline SVG faithful to uploaded Columbus Coffee cup + spoon & fork mark -->
+          <svg class="w-8 h-8 shrink-0 mr-2" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" fill="#4E2412"/>
+            <!-- Steam -->
+            <path d="M43 27C41 22 45 18 43 13" stroke="#F3DFC8" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M53 27C51 22 55 18 53 13" stroke="#F3DFC8" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Cup silhouette -->
+            <path d="M24 37H72C72 56 61 69 48 69C35 69 24 56 24 37Z" fill="#F3DFC8"/>
+            <path d="M33 70H63L60 76H36L33 70Z" fill="#F3DFC8"/>
+            <!-- Handle -->
+            <path d="M70 42H76C81 42 84 46 84 51C84 56 81 60 76 60H67" stroke="#F3DFC8" stroke-width="5" stroke-linecap="round"/>
+            <!-- Negative-space Spoon & Fork inside cup -->
+            <ellipse cx="47" cy="46" rx="8" ry="4.5" fill="#4E2412"/>
+            <rect x="54" y="44.7" width="16" height="2.6" rx="1.3" fill="#4E2412"/>
+            <rect x="27" y="55.5" width="17" height="2.6" rx="1.3" fill="#4E2412"/>
+            <path d="M43 53.5H54M43 56.8H54M43 60H54" stroke="#4E2412" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="leading-none">
+            <span class="block font-sans font-extrabold text-[11px] sm:text-xs tracking-[0.14em] text-[#4E2412]">COLUMBUS COFFEE</span>
+            <span class="block font-sans font-bold text-[8.5px] tracking-[0.22em] text-[#6B371E] mt-0.5">THE COZY EATERY</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Right (Desktop): Navigation Links + WhatsApp Book Now CTA -->
+      <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+        <a href="index.html" data-route="home" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">Home</a>
+        <a href="vibe-room.html" data-route="vibe-room" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm flex items-center gap-1.5">
+          <span>Vibe Room</span>
+          <span class="inline-block w-1.5 h-1.5 rounded-full bg-amberwarm"></span>
+        </a>
+        <a href="menu.html" data-route="menu" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">Menu</a>
+        <a href="about-us.html" data-route="about-us" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">About Us</a>
+        <a href="contact.html" data-route="contact" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">Contact</a>
+
+        <a href="https://wa.me/917386122100?text=Hi%20Columbus%20Coffee%2C%20I%27d%20like%20to%20make%20a%20reservation."
+           target="_blank" rel="noopener noreferrer"
+           class="ml-2 inline-flex items-center gap-2 bg-terracotta hover:bg-[#9E4114] text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full shadow-md transition-all duration-300 hover:scale-105">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>Book Now</span>
+        </a>
+      </nav>
+
+      <!-- Mobile (<900px / lg): 3-Line Hamburger Toggle -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false"
+              class="lg:hidden p-2.5 rounded-xl focus:outline-none transition-colors">
+        <div class="w-6 h-5 flex flex-col justify-between items-end">
+          <span id="ham-line-1" class="block h-0.5 w-6 bg-current rounded-full transition-all duration-300"></span>
+          <span id="ham-line-2" class="block h-0.5 w-5 bg-current rounded-full transition-all duration-300"></span>
+          <span id="ham-line-3" class="block h-0.5 w-6 bg-current rounded-full transition-all duration-300"></span>
+        </div>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Drawer (Solid Opaque Light Cream Background for High Contrast Over Hero Images) -->
+    <div id="mobile-menu-drawer" style="background-color: #FAF6F0; color: #1C1410;" class="lg:hidden hidden bg-[#FAF6F0] text-[#1C1410] border-b-2 border-[#E8DDD0] shadow-2xl px-6 pt-4 pb-7">
+      <nav class="flex flex-col space-y-2.5" aria-label="Mobile Navigation">
+        <a href="index.html" data-route="home" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">Home</a>
+        <a href="vibe-room.html" data-route="vibe-room" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition flex items-center justify-between">
+          <span>Vibe Room &amp; Cozy Hub</span>
+          <span class="font-pixel-accent text-[10px] bg-roast text-amber-200 px-2 py-0.5 rounded">PRIVATE</span>
+        </a>
+        <a href="menu.html" data-route="menu" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">Menu</a>
+        <a href="about-us.html" data-route="about-us" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">About Us</a>
+        <a href="contact.html" data-route="contact" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">Contact</a>
+        <div class="pt-2">
+          <a href="https://wa.me/917386122100?text=Hi%20Columbus%20Coffee%2C%20I%27d%20like%20to%20make%20a%20reservation."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full flex items-center justify-center gap-2 bg-terracotta text-white font-semibold py-3.5 rounded-full shadow-md">
+            <span>Book Table / Room on WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ==========================================================================
+       MAIN APPLICATION CONTAINER (5 PAGES VIA CLEAN CLIENT-SIDE ROUTING)
+       ========================================================================== -->
+  <main id="app-content">
+    <!-- ************************************************************************
+         PAGE 3: MULTI-CUISINE MENU (#menu) — CONCU-INSPIRED EDITORIAL MENU
+         ************************************************************************ -->
+    <section id="page-menu" class="page-view active-page pb-28 bg-cream">
+      <!-- Dark Espresso Menu Header Block -->
+      <div class="bg-espresso text-cream pt-[68px] border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-9 sm:pb-11">
+          <!-- Compact Global Cuisine Showcase Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.22em] text-amber-300">All-Day Global Kitchen &bull; 9 AM – Midnight</span>
+              <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-1.5">
+                Our Multi-Cuisine Menu
+              </h1>
+              <!-- Swiggy & Zomato Order CTAs directly beneath the heading -->
+              <div class="mt-4 flex flex-wrap items-center gap-2.5" aria-label="Order Online on Swiggy or Zomato">
+                <span class="text-xs font-bold uppercase tracking-wider text-cream/75 mr-1">Order Delivery:</span>
+                <a href="https://www.swiggy.com/city/hyderabad/columbus-coffee-the-cozy-eatery-punjagutta-panjagutta-rest1004640"
+                   target="_blank" rel="noopener noreferrer"
+                   class="px-4 py-2 rounded-full bg-[#FC8019] hover:bg-[#e36f0e] text-white font-bold text-xs sm:text-sm transition-all duration-200 hover:scale-105 shadow-sm">
+                  Order on Swiggy &#8599;
+                </a>
+                <a href="https://www.zomato.com/hyderabad/columbus-coffee-the-cozy-eatery-punjagutta"
+                   target="_blank" rel="noopener noreferrer"
+                   class="px-4 py-2 rounded-full bg-[#E23744] hover:bg-[#c92a36] text-white font-bold text-xs sm:text-sm transition-all duration-200 hover:scale-105 shadow-sm">
+                  Order on Zomato &#8599;
+                </a>
+              </div>
+            </div>
+            <!-- Compact Cuisine Pills Highlighting Variety -->
+            <div class="flex flex-wrap gap-1.5 max-w-md">
+              <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold text-cream">Specialty Coffee</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold text-cream">Italian</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold text-cream">Thai &bull; Japanese &bull; Chinese &bull; Singaporean</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold text-cream">Indian &amp; Middle Eastern</span>
+              <span class="px-2.5 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold text-cream">Mexican &bull; Burgers &bull; Smoothie Bowls</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
+        <!-- Sticky Category Tabs & Search/Filter Bar -->
+        <div class="sticky top-[68px] z-30 bg-cream/95 backdrop-blur-md py-4 border-b border-oat space-y-3">
+          <div id="menu-category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+            <!-- Populated dynamically by JS -->
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="relative flex-1 min-w-[210px] max-w-sm">
+              <input id="menu-search" type="search" placeholder="Search dishes, coffee, pasta, Thai..."
+                     class="w-full pl-9 pr-4 py-2 rounded-full bg-sand/80 border border-oat text-xs sm:text-sm text-espresso placeholder:text-stone focus:outline-none focus:border-terracotta transition" />
+              <svg class="w-4 h-4 text-stone absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+              </svg>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button id="filter-veg-btn" type="button"
+                      class="px-3.5 py-1.5 rounded-full border border-oat bg-sand/60 text-xs font-semibold text-espresso hover:bg-sage hover:text-white hover:border-sage transition">
+                Veg Only
+              </button>
+              <button id="filter-best-btn" type="button"
+                      class="px-3.5 py-1.5 rounded-full border border-oat bg-sand/60 text-xs font-semibold text-espresso hover:border-terracotta transition">
+                &#9733; Bestsellers
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Concu-Style Clean Two-Column Menu Sections Container -->
+        <div id="menu-sections-container" class="mt-10 space-y-14">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ==========================================================================
+       PERSISTENT FOOTER (APPEARS AT BOTTOM OF EVERY PAGE)
+       ========================================================================== -->
+  <footer class="bg-espresso text-cream/90 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-10">
+
+        <!-- Left Side: Exact Address, Google Maps Link, Phone, Email & Socials -->
+        <div class="space-y-4 max-w-lg">
+          <p class="text-sm sm:text-base text-cream/90 leading-relaxed">
+            H.No: 6, G.S Plaza Center Point, Hyderabad Central Mall, 674/1, Cross Road, Punjagutta X Roads, Hyderabad, Telangana 500082
+          </p>
+
+          <div>
+            <a href="https://maps.google.com/?q=H.No:+6,+G.S+Plaza+Center+Point,+Hyderabad+Central+Mall,+674/1,+Cross+Road,+Punjagutta+X+Roads,+Hyderabad,+Telangana+500082"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-terracotta hover:bg-[#9E4114] text-white text-xs font-semibold transition">
+              <span>View on Google Maps</span>
+              <span>&#8599;</span>
+            </a>
+          </div>
+
+          <div class="space-y-1 text-sm">
+            <p>Phone: <a href="tel:+917386122100" class="text-amber-200 hover:underline">+91 7386122100</a></p>
+            <p>Email: <a href="mailto:coffeecolumbus848@gmail.com" class="text-amber-200 hover:underline">coffeecolumbus848@gmail.com</a></p>
+          </div>
+
+          <!-- Social Media Icon Links -->
+          <div class="pt-1 flex items-center gap-3">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/columbuscoffee.hyd/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/917386122100" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-sage flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@ColumbusCoffee-TheCozyEatery" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: Quick Links -->
+        <div class="md:text-right">
+          <h3 class="font-display text-lg font-bold text-white mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html" data-route="home" class="text-cream/80 hover:text-amber-300 transition">Home</a></li>
+            <li><a href="vibe-room.html" data-route="vibe-room" class="text-cream/80 hover:text-amber-300 transition">Vibe Room</a></li>
+            <li><a href="menu.html" data-route="menu" class="text-cream/80 hover:text-amber-300 transition">Menu</a></li>
+            <li><a href="about-us.html" data-route="about-us" class="text-cream/80 hover:text-amber-300 transition">About Us</a></li>
+            <li><a href="contact.html" data-route="contact" class="text-cream/80 hover:text-amber-300 transition">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================================================
+       JAVASCRIPT: ROUTING, CAROUSEL, CONCU MENU DATA, REVIEWS & SCROLL REVEALS
+       ========================================================================== -->
+  <script src="script.js"></script>
+</body>
+</html>

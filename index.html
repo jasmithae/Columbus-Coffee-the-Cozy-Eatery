@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Columbus Coffee – The Cozy Eatery | Punjagutta, Hyderabad</title>
+  <meta name="description" content="Columbus Coffee – The Cozy Eatery in Punjagutta, Hyderabad. Warmly lit cafe, private disturbance-free Vibe Room & Cozy Hub, global multi-cuisine menu, open 9 AM to Midnight." />
+
+  <!-- Google Fonts: Fraunces (Editorial Display), Plus Jakarta Sans (Clean Geometric Body), Silkscreen (Cozy Pixel-Art Accent) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#1C1410',
+            roast: '#4E2412',
+            cream: '#FAF6F0',
+            sand: '#F2EAE0',
+            oat: '#E8DDD0',
+            terracotta: '#B8501C',
+            amberwarm: '#D97724',
+            sage: '#4E5D46',
+            charcoal: '#2A211C',
+            stone: '#6F6259'
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            pixel: ['Silkscreen', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- ==========================================================================
+       PERSISTENT TOP NAVIGATION BAR (SLIM 68px, TRANSPARENT ON HERO, FROSTED ON SCROLL)
+       ========================================================================== -->
+  <header id="main-navbar" class="fixed top-0 left-0 right-0 z-50 h-[68px] transition-all duration-300 text-white">
+    <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      
+      <!-- Left: Columbus Coffee Logo (Navigates to Home) -->
+      <a href="index.html" data-route="home" class="flex items-center gap-2.5 group focus:outline-none" aria-label="Columbus Coffee Home">
+        <!-- REPLACE WITH: <img src="assets/logo-horizontal.png" alt="Columbus Coffee - The Cozy Eatery" class="h-11 w-auto rounded-full" data-logo-horizontal> -->
+        <div data-logo-horizontal class="flex items-center bg-[#F3DFC8] text-[#4E2412] px-3 py-1 rounded-full shadow-sm border border-[#4E2412]/15 transition-transform duration-300 group-hover:scale-[1.03]">
+          <!-- Inline SVG faithful to uploaded Columbus Coffee cup + spoon & fork mark -->
+          <svg class="w-8 h-8 shrink-0 mr-2" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" fill="#4E2412"/>
+            <!-- Steam -->
+            <path d="M43 27C41 22 45 18 43 13" stroke="#F3DFC8" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M53 27C51 22 55 18 53 13" stroke="#F3DFC8" stroke-width="3.2" stroke-linecap="round"/>
+            <!-- Cup silhouette -->
+            <path d="M24 37H72C72 56 61 69 48 69C35 69 24 56 24 37Z" fill="#F3DFC8"/>
+            <path d="M33 70H63L60 76H36L33 70Z" fill="#F3DFC8"/>
+            <!-- Handle -->
+            <path d="M70 42H76C81 42 84 46 84 51C84 56 81 60 76 60H67" stroke="#F3DFC8" stroke-width="5" stroke-linecap="round"/>
+            <!-- Negative-space Spoon & Fork inside cup -->
+            <ellipse cx="47" cy="46" rx="8" ry="4.5" fill="#4E2412"/>
+            <rect x="54" y="44.7" width="16" height="2.6" rx="1.3" fill="#4E2412"/>
+            <rect x="27" y="55.5" width="17" height="2.6" rx="1.3" fill="#4E2412"/>
+            <path d="M43 53.5H54M43 56.8H54M43 60H54" stroke="#4E2412" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <div class="leading-none">
+            <span class="block font-sans font-extrabold text-[11px] sm:text-xs tracking-[0.14em] text-[#4E2412]">COLUMBUS COFFEE</span>
+            <span class="block font-sans font-bold text-[8.5px] tracking-[0.22em] text-[#6B371E] mt-0.5">THE COZY EATERY</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Right (Desktop): Navigation Links + WhatsApp Book Now CTA -->
+      <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+        <a href="index.html" data-route="home" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">Home</a>
+        <a href="vibe-room.html" data-route="vibe-room" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm flex items-center gap-1.5">
+          <span>Vibe Room</span>
+          <span class="inline-block w-1.5 h-1.5 rounded-full bg-amberwarm"></span>
+        </a>
+        <a href="menu.html" data-route="menu" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">Menu</a>
+        <a href="about-us.html" data-route="about-us" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">About Us</a>
+        <a href="contact.html" data-route="contact" class="nav-link text-sm font-medium tracking-wide transition-colors hover:text-amberwarm">Contact</a>
+
+        <a href="https://wa.me/917386122100?text=Hi%20Columbus%20Coffee%2C%20I%27d%20like%20to%20make%20a%20reservation."
+           target="_blank" rel="noopener noreferrer"
+           class="ml-2 inline-flex items-center gap-2 bg-terracotta hover:bg-[#9E4114] text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full shadow-md transition-all duration-300 hover:scale-105">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>Book Now</span>
+        </a>
+      </nav>
+
+      <!-- Mobile (<900px / lg): 3-Line Hamburger Toggle -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false"
+              class="lg:hidden p-2.5 rounded-xl focus:outline-none transition-colors">
+        <div class="w-6 h-5 flex flex-col justify-between items-end">
+          <span id="ham-line-1" class="block h-0.5 w-6 bg-current rounded-full transition-all duration-300"></span>
+          <span id="ham-line-2" class="block h-0.5 w-5 bg-current rounded-full transition-all duration-300"></span>
+          <span id="ham-line-3" class="block h-0.5 w-6 bg-current rounded-full transition-all duration-300"></span>
+        </div>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Drawer (Solid Opaque Light Cream Background for High Contrast Over Hero Images) -->
+    <div id="mobile-menu-drawer" style="background-color: #FAF6F0; color: #1C1410;" class="lg:hidden hidden bg-[#FAF6F0] text-[#1C1410] border-b-2 border-[#E8DDD0] shadow-2xl px-6 pt-4 pb-7">
+      <nav class="flex flex-col space-y-2.5" aria-label="Mobile Navigation">
+        <a href="index.html" data-route="home" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">Home</a>
+        <a href="vibe-room.html" data-route="vibe-room" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition flex items-center justify-between">
+          <span>Vibe Room &amp; Cozy Hub</span>
+          <span class="font-pixel-accent text-[10px] bg-roast text-amber-200 px-2 py-0.5 rounded">PRIVATE</span>
+        </a>
+        <a href="menu.html" data-route="menu" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">Menu</a>
+        <a href="about-us.html" data-route="about-us" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">About Us</a>
+        <a href="contact.html" data-route="contact" class="mobile-nav-link py-2.5 px-3.5 rounded-xl font-semibold text-base text-[#1C1410] hover:bg-[#F2EAE0] transition">Contact</a>
+        <div class="pt-2">
+          <a href="https://wa.me/917386122100?text=Hi%20Columbus%20Coffee%2C%20I%27d%20like%20to%20make%20a%20reservation."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full flex items-center justify-center gap-2 bg-terracotta text-white font-semibold py-3.5 rounded-full shadow-md">
+            <span>Book Table / Room on WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ==========================================================================
+       MAIN APPLICATION CONTAINER (5 PAGES VIA CLEAN CLIENT-SIDE ROUTING)
+       ========================================================================== -->
+  <main id="app-content">
+
+    <!-- ************************************************************************
+         PAGE 1: HOME (#home)
+         ************************************************************************ -->
+    <section id="page-home" class="page-view active-page">
+
+      <!-- 1. FULL-VIEWPORT HERO CAROUSEL -->
+      <div class="relative w-full h-[100svh] min-h-[620px] overflow-hidden bg-espresso text-white">
+        <!-- Slide 1 -->
+        <div class="hero-slide active" data-slide="0">
+          <!-- REPLACE IMAGE: assets/hero-1.jpg -->
+          <img src="./Images/order-counter.jpg"
+               alt="Warmly lit cozy interior of Columbus Coffee in Punjagutta" />
+        </div>
+        <!-- Slide 2 -->
+        <div class="hero-slide" data-slide="1">
+          <!-- REPLACE IMAGE: assets/hero-2.jpg -->
+          <img src="./Images/main-dining-1.png"
+               alt="Private work and celebration room ambiance at Columbus Coffee" />
+        </div>
+        <!-- Slide 3 -->
+        <div class="hero-slide" data-slide="2">
+          <!-- REPLACE IMAGE: assets/hero-3.jpg -->
+          <img src="./Images/latte-art.png"
+               alt="Multi-cuisine gourmet dishes and specialty coffee spread" />
+        </div>
+
+        <!-- Dark Editorial Gradient Overlay for Maximum Readability -->
+        <div class="absolute inset-0 bg-gradient-to-b from-espresso/70 via-espresso/50 to-espresso/85 pointer-events-none"></div>
+
+        <!-- Decorative Nove-style subtle geometric ring in background -->
+        <div class="hidden md:block absolute -right-24 top-28 w-96 h-96 rounded-full border border-white/10 pointer-events-none shape-spin"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-start pt-14">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-xs sm:text-sm font-medium tracking-wider uppercase text-amber-200 mb-5">
+            <span class="w-2 h-2 rounded-full bg-amberwarm animate-pulse"></span>
+            Punjagutta, Hyderabad &bull; Open 9 AM – Midnight
+          </span>
+
+          <h1 class="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[1.03] text-white max-w-4xl">
+            Columbus Coffee
+            <span class="block text-2xl sm:text-3xl md:text-4xl font-normal italic text-amber-200/95 mt-2">
+              The Cozy Eatery
+            </span>
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg md:text-xl text-cream/90 max-w-2xl leading-relaxed font-normal">
+            Warmly lit neighborhood sanctuary blending specialty brews, disturbance-free private work &amp; hangout rooms, and an all-day global kitchen open till midnight.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="menu.html" data-route="menu"
+               class="px-7 py-3.5 rounded-full bg-terracotta hover:bg-[#9E4114] text-white font-semibold text-sm sm:text-base shadow-lg transition-all duration-300 hover:scale-105">
+              Explore Menu
+            </a>
+            <a href="vibe-room.html" data-route="vibe-room"
+               class="px-7 py-3.5 rounded-full bg-white/15 hover:bg-white hover:text-espresso backdrop-blur-md border border-white/35 text-white font-semibold text-sm sm:text-base transition-all duration-300">
+              Explore Private Rooms
+            </a>
+          </div>
+        </div>
+
+        <!-- Carousel Slide Dots -->
+        <div class="absolute bottom-7 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5" role="tablist" aria-label="Hero Slides">
+          <button type="button" class="hero-dot w-8 h-2 rounded-full bg-white transition-all" data-target="0" aria-label="Slide 1"></button>
+          <button type="button" class="hero-dot w-2.5 h-2 rounded-full bg-white/45 hover:bg-white/80 transition-all" data-target="1" aria-label="Slide 2"></button>
+          <button type="button" class="hero-dot w-2.5 h-2 rounded-full bg-white/45 hover:bg-white/80 transition-all" data-target="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+
+
+      <!-- 2. ASYMMETRIC BENTO GRID: VIBE ROOM, COZY HUB & MAIN LOUNGE (ROAST CCX + NOVE INSPIRED) -->
+      <section class="relative py-20 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <!-- Playful Nove-inspired floating geometric shapes in negative space -->
+        <div class="hidden lg:block absolute -left-10 top-16 w-24 h-24 rounded-full bg-amberwarm/10 shape-float pointer-events-none"></div>
+        <div class="hidden lg:block absolute right-8 top-12 w-16 h-16 rotate-12 rounded-2xl border-2 border-terracotta/20 shape-float pointer-events-none"></div>
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta mb-2">Spaces Built Around Your Pace</p>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-espresso leading-tight">
+              Work Quietly. Gather Freely.
+            </h2>
+          </div>
+          <p class="text-stone text-sm sm:text-base max-w-md">
+            Whether you need zero-distraction privacy for 20 people, an intimate cabin, or a warmly lit dining table, choose your corner.
+          </p>
+        </div>
+
+        <!-- Bento Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          
+          <!-- LARGEST BOX 1: THE VIBE ROOM (7 cols on desktop) -->
+          <div onclick="navigateTo('vibe-room', 'vibe-room-section')"
+               class="bento-card vibe-featured-card lg:col-span-7 h-[430px] sm:h-[480px] group reveal">
+            <!-- REPLACE IMAGE: assets/vibe-room-card.jpg -->
+            <img src="./Images/vibe-room.png"
+                 alt="The Vibe Room private group meeting and work space"
+                 class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/95 via-espresso/50 to-espresso/25"></div>
+
+            <!-- Decorative Top Corner Mini Pixel String Lights -->
+            <svg class="absolute top-0 right-0 w-44 h-12 pixel-art pointer-events-none opacity-95" viewBox="0 0 110 30" fill="none" aria-hidden="true">
+              <path d="M0 3 H30 V6 H65 V9 H95 V5 H110" stroke="#1C1410" stroke-width="2"/>
+              <rect class="fairy-bulb-a" x="18" y="5" width="5" height="6" fill="#FFBE44"/>
+              <rect class="fairy-bulb-b" x="48" y="8" width="5" height="6" fill="#FFE082"/>
+              <rect class="fairy-bulb-c" x="80" y="10" width="5" height="6" fill="#FF8C42"/>
+              <rect class="fairy-bulb-a" x="100" y="6" width="5" height="6" fill="#FFBE44"/>
+            </svg>
+
+            <!-- Cozy Pixel-Art Accent Badge (Editorial + Fun Balance) -->
+            <div class="absolute top-5 left-5 right-5 flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-2 bg-espresso/95 backdrop-blur-md border-2 border-amber-300/60 text-amber-200 px-3.5 py-1.5 rounded-lg font-pixel-accent text-[11px] shadow-md">
+                <!-- Animated steaming pixel coffee cup icon -->
+                <svg class="w-4 h-4 pixel-art" viewBox="0 0 16 16" fill="none">
+                  <rect x="3" y="6" width="8" height="7" fill="#F6C36B"/>
+                  <rect x="11" y="7" width="2" height="4" fill="#F6C36B"/>
+                  <rect x="2" y="13" width="10" height="1" fill="#FFE082"/>
+                  <rect class="pixel-steam-1" x="4" y="3" width="1" height="2" fill="#FFF"/>
+                  <rect class="pixel-steam-2" x="8" y="2" width="1" height="2" fill="#FFF"/>
+                </svg>
+                PRIVATE CABIN &bull; UP TO 35 GUESTS
+              </span>
+              <span class="inline-flex items-center gap-1 bg-terracotta border border-amber-200/40 text-white font-pixel-accent text-[10px] px-3 py-1 rounded-lg shadow">
+                &#9733; SIGNATURE SUITE
+              </span>
+            </div>
+
+            <!-- Bottom Overlay Text -->
+            <div class="absolute bottom-6 left-6 right-6 sm:bottom-8 sm:left-8 sm:right-8 text-white">
+              <div class="flex flex-wrap gap-1.5 mb-2.5">
+                <span class="px-2.5 py-0.5 rounded bg-white/15 backdrop-blur-sm font-pixel-accent text-[10px] text-amber-200">SOUND-BUFFERED</span>
+                <span class="px-2.5 py-0.5 rounded bg-white/15 backdrop-blur-sm font-pixel-accent text-[10px] text-amber-200">MEETINGS &amp; CELEBRATIONS</span>
+              </div>
+              <h3 class="font-display text-3xl sm:text-4xl font-bold mb-2 group-hover:text-amber-200 transition-colors">
+                The Vibe Room
+              </h3>
+              <p class="text-cream/90 text-sm sm:text-base max-w-xl leading-relaxed mb-4">
+                Our premium private cabin for up to 35 guests—crafted for business meetings, team offsites, birthdays, kitty parties, anniversaries, and memorable gatherings.
+              </p>
+              <span class="inline-flex items-center gap-2 bg-amberwarm/20 border border-amber-300/40 px-4 py-2 rounded-lg font-pixel-accent text-xs text-amber-200 group-hover:bg-amberwarm group-hover:text-espresso transition-all">
+                ENTER THE VIBE ROOM &rarr;
+              </span>
+            </div>
+          </div>
+
+          <!-- RIGHT STACK: COZY HUB + MAIN DINING LOUNGE (5 cols on desktop) -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            
+            <!-- FEATURED BOX 2: THE COZY HUB -->
+            <div onclick="navigateTo('vibe-room', 'cozy-hub-section')"
+                 class="bento-card vibe-featured-card h-[275px] sm:h-[285px] group reveal reveal-right">
+              <!-- REPLACE IMAGE: assets/cozy-hub-card.jpg -->
+              <img src="./Images/cozy-hub.png"
+                   alt="The Cozy Hub quiet private work cabin and small meetup room"
+                   class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/95 via-espresso/55 to-espresso/20"></div>
+
+              <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+                <span class="inline-flex items-center gap-1.5 bg-espresso/95 backdrop-blur-md border-2 border-amber-300/50 text-amber-200 px-3 py-1 rounded-lg font-pixel-accent text-[10px]">
+                  <!-- Mini Pixel Lamp Icon -->
+                  <svg class="w-3.5 h-3.5 pixel-art" viewBox="0 0 16 16" fill="none">
+                    <rect x="5" y="2" width="6" height="4" fill="#F6C36B"/>
+                    <rect x="7" y="6" width="2" height="6" fill="#D97724"/>
+                    <rect x="4" y="12" width="8" height="2" fill="#F6C36B"/>
+                  </svg>
+                  COZY HUB &bull; 8–10 GUESTS &bull; FREE
+                </span>
+              </div>
+
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <h3 class="font-display text-2xl sm:text-3xl font-bold mb-1.5 group-hover:text-amber-200 transition-colors">
+                  The Cozy Hub
+                </h3>
+                <p class="text-cream/90 text-xs sm:text-sm leading-relaxed mb-3">
+                  Free-of-cost private nook for 8–10 guests—made for casual meetups, creative sessions, catching up with friends, or relaxing with coffee &amp; bites.
+                </p>
+                <span class="inline-flex items-center gap-1.5 font-pixel-accent text-[11px] text-amber-300 group-hover:translate-x-1 transition-transform">
+                  EXPLORE COZY HUB &rarr;
+                </span>
+              </div>
+            </div>
+
+            <!-- BOX 3: EXPANSIVE MAIN CASUAL DINING HALL -->
+            <div onclick="navigateTo('vibe-room', 'main-lounge-section')"
+                 class="bento-card h-[171px] bg-roast text-white group reveal reveal-right">
+              <!-- REPLACE IMAGE: assets/main-hall-card.jpg -->
+              <img src="./Images/main-dining-3.png"
+                   alt="Expansive warmly lit main casual dining area at Columbus Coffee"
+                   class="w-full h-full object-cover opacity-55" />
+              <div class="absolute inset-0 bg-gradient-to-r from-espresso/95 via-espresso/75 to-espresso/40"></div>
+              <div class="absolute inset-0 p-5 sm:p-6 flex flex-col justify-center">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-amber-300 mb-1">Beyond Private Rooms</span>
+                <h4 class="font-display text-xl sm:text-2xl font-bold text-white">Spacious Main Dining Lounge</h4>
+                <p class="text-xs sm:text-sm text-cream/85 mt-1 max-w-md">
+                  A much larger, plushly furnished, warmly lit general dining floor for relaxed coffee dates and family meals.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 3. MULTI-CUISINE SHOWCASE SUBSECTION (DARKENED VISUAL CARDS -> MENU FILTER) -->
+      <section class="py-20 bg-sand/80 border-y border-oat">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta mb-2">More Than Just Great Coffee</p>
+              <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-espresso">
+                A Global Multi-Cuisine Kitchen
+              </h2>
+            </div>
+            <a href="menu.html" data-route="menu" class="inline-flex items-center gap-2 text-sm font-bold text-roast hover:text-terracotta transition-colors">
+              View Full Menu &amp; Prices <span>&rarr;</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            <!-- Cuisine 1: Italian -->
+            <div onclick="openMenuCategory('Italian')" class="bento-card h-64 group reveal">
+              <!-- REPLACE IMAGE: assets/cuisine-italian.jpg -->
+              <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+                   alt="Artisanal Italian pizza and creamy pasta" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/45 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="text-[11px] uppercase tracking-widest text-amber-300 font-semibold">Hand-Stretched &amp; Al Dente</span>
+                <h3 class="font-display text-2xl font-bold mt-0.5">Italian Classics</h3>
+                <p class="text-xs text-cream/85 mt-1">Thin-crust pizzas, rich Alfredo &amp; Arrabbiata pastas, and garlic herb breads.</p>
+              </div>
+            </div>
+
+            <!-- Cuisine 2: Pan-Asian -->
+            <div onclick="openMenuCategory('Asian')" class="bento-card h-64 group reveal">
+              <!-- REPLACE IMAGE: assets/cuisine-asian.jpg -->
+              <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=800&q=80"
+                   alt="Pan-Asian Thai curry, ramen, and wok noodles" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/45 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="text-[11px] uppercase tracking-widest text-amber-300 font-semibold">Thai &bull; Japanese &bull; Chinese &bull; Singaporean</span>
+                <h3 class="font-display text-2xl font-bold mt-0.5">Pan-Asian Wok &amp; Bowls</h3>
+                <p class="text-xs text-cream/85 mt-1">Aromatic Thai curries, Singapore noodles, Japanese teriyaki, and crispy starters.</p>
+              </div>
+            </div>
+
+            <!-- Cuisine 3: Indian & Middle Eastern -->
+            <div onclick="openMenuCategory('Rice Bowls & Rice Platters')" class="bento-card h-64 group reveal">
+              <!-- REPLACE IMAGE: assets/cuisine-indian-me.jpg -->
+              <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+                   alt="Indian rice bowls and Middle Eastern mezze platters" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/45 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="text-[11px] uppercase tracking-widest text-amber-300 font-semibold">Spiced &amp; Char-Grilled</span>
+                <h3 class="font-display text-2xl font-bold mt-0.5">Indian &amp; Middle Eastern</h3>
+                <p class="text-xs text-cream/85 mt-1">Hearty Indian comfort bowls, smoky kebabs, creamy hummus platters &amp; falafel.</p>
+              </div>
+            </div>
+
+            <!-- Cuisine 4: Mexican, Burgers & Cheese Bites -->
+            <div onclick="openMenuCategory('Burgers & Sandwiches')" class="bento-card h-64 group reveal">
+              <!-- REPLACE IMAGE: assets/cuisine-burgers.jpg -->
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+                   alt="Gourmet stacked burgers, loaded nachos, and crispy cheese bites" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/45 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="text-[11px] uppercase tracking-widest text-amber-300 font-semibold">Crave-Worthy Comfort</span>
+                <h3 class="font-display text-2xl font-bold mt-0.5">Mexican, Burgers &amp; Bites</h3>
+                <p class="text-xs text-cream/85 mt-1">Juicy gourmet burgers, club sandwiches, loaded Mexican nachos &amp; molten cheese bites.</p>
+              </div>
+            </div>
+
+            <!-- Cuisine 5: Healthy Salads, Smoothie Bowls & Breakfast -->
+            <div onclick="openMenuCategory('Healthy Wealthy')" class="bento-card h-64 group reveal">
+              <!-- REPLACE IMAGE: assets/cuisine-healthy.jpg -->
+              <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=80"
+                   alt="Fresh smoothie bowls, crisp salads, and all-day breakfast" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/45 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="text-[11px] uppercase tracking-widest text-amber-300 font-semibold">Wholesome &amp; Fresh</span>
+                <h3 class="font-display text-2xl font-bold mt-0.5">Salads &amp; All-Day Breakfast</h3>
+                <p class="text-xs text-cream/85 mt-1">Vibrant smoothie bowls, farm-fresh salads, fluffy pancakes, and wholesome egg platters.</p>
+              </div>
+            </div>
+
+            <!-- Cuisine 6: Specialty Coffee & Brews -->
+            <div onclick="openMenuCategory('Hot & Cold Beverages')" class="bento-card h-64 group reveal">
+              <!-- REPLACE IMAGE: assets/cuisine-coffee.jpg -->
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+                   alt="Artisanal espresso, pour-over coffee, and cold brews" class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-espresso/90 via-espresso/45 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <span class="text-[11px] uppercase tracking-widest text-amber-300 font-semibold">Crafted By Skilled Baristas</span>
+                <h3 class="font-display text-2xl font-bold mt-0.5">Specialty Coffee &amp; Coolers</h3>
+                <p class="text-xs text-cream/85 mt-1">Velvety flat whites, single-origin pour-overs, cold brews, and signature shakes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 4. BRIEF ABOUT US SECTION -->
+      <section class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div class="lg:col-span-6 reveal reveal-left">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3]">
+              <!-- REPLACE IMAGE: assets/about-home-preview.jpg -->
+              <img src="./Images/main-dining-5.png"
+                   alt="Warm wooden interiors and cozy corner at Columbus Coffee Punjagutta"
+                   class="w-full h-full object-cover" />
+              <div class="absolute bottom-4 left-4 bg-cream/95 backdrop-blur-md px-4 py-2.5 rounded-2xl shadow-md">
+                <p class="font-display font-bold text-espresso text-sm">Punjagutta X Roads</p>
+                <p class="text-xs text-stone">Hyderabad's Cozy Neighborhood Hub</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 reveal reveal-right">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta">Our Story</span>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-espresso mt-2 leading-tight">
+              Where Great Coffee Meets Unhurried Conversations
+            </h2>
+            <p class="mt-5 text-stone text-base sm:text-lg leading-relaxed">
+              Nestled right at Punjagutta X Roads, <strong class="text-espresso">Columbus Coffee – The Cozy Eatery</strong> was created to be more than a quick caffeine stop. We combined the warmth of an intimate neighborhood coffee house with an ultra-hygienic global kitchen and dedicated, disturbance-free rooms where Hyderabad comes to work, unwind, and celebrate.
+            </p>
+            <p class="mt-4 text-stone text-base leading-relaxed">
+              From morning smoothie bowls and quiet laptop sessions to late-night Pan-Asian and Italian feasts until midnight, every corner is designed to make you feel right at home.
+            </p>
+            <div class="mt-8">
+              <a href="about-us.html" data-route="about-us"
+                 class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-espresso hover:bg-roast text-white font-semibold text-sm transition-all duration-300 hover:scale-105 shadow-md">
+                <span>Read More About Us</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 5. WEEKEND LIVE INDIE PERFORMANCES HIGHLIGHT -->
+      <section class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto pb-20">
+        <div class="relative rounded-3xl overflow-hidden bg-espresso text-white shadow-2xl reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+            <div class="lg:col-span-7 p-8 sm:p-12 lg:p-14 z-10">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amberwarm/20 border border-amberwarm/40 text-amber-300 text-xs font-semibold uppercase tracking-wider mb-4">
+                Weekend Evenings &bull; Live Unplugged
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
+                Soulful Indie Nights Under Warm Lights
+              </h2>
+              <p class="mt-4 text-cream/85 text-sm sm:text-base leading-relaxed max-w-xl">
+                As the weekend sets in, our main dining lounge comes alive with intimate acoustic and indie performances by talented local Hyderabad singers—pairing mellow melodies with freshly brewed coffee and late-night plates.
+              </p>
+              <div class="mt-6 flex flex-wrap items-center gap-4 text-xs sm:text-sm text-amber-200/90 font-medium">
+                <span class="flex items-center gap-1.5">&#9835; Local Indie Artists</span>
+                <span>&bull;</span>
+                <span>Acoustic &amp; Mellow Vibes</span>
+                <span>&bull;</span>
+                <span>No Cover Charge</span>
+              </div>
+            </div>
+            <div class="lg:col-span-5 h-64 lg:h-full min-h-[280px] relative">
+              <!-- REPLACE IMAGE: assets/live-music-weekend.jpg -->
+              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=85"
+                   alt="Acoustic live music performance evening at Columbus Coffee"
+                   class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-espresso via-espresso/30 to-transparent"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 6. CAFE STANDARDS & PERSUASIVE SOCIAL PROOF METRICS -->
+      <section class="py-16 bg-sand border-t border-oat">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta mb-2">Why Hyderabad Loves Us</p>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-espresso">
+              Hospitality Backed by Consistency
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-16 reveal">
+            <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-oat text-center shadow-sm hover:shadow-md transition">
+              <div class="font-display text-3xl sm:text-4xl font-bold text-terracotta">4.8 &#9733;</div>
+              <div class="font-semibold text-espresso text-sm sm:text-base mt-1">2,000+ Google Reviews</div>
+              <p class="text-xs text-stone mt-1.5">Rated among Punjagutta's highest-loved cozy cafes</p>
+            </div>
+            <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-oat text-center shadow-sm hover:shadow-md transition">
+              <div class="font-display text-3xl sm:text-4xl font-bold text-espresso">3+ Years</div>
+              <div class="font-semibold text-espresso text-sm sm:text-base mt-1">Trusted Local Favorite</div>
+              <p class="text-xs text-stone mt-1.5">Three years of warm service and loyal regulars</p>
+            </div>
+            <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-oat text-center shadow-sm hover:shadow-md transition">
+              <div class="font-display text-3xl sm:text-4xl font-bold text-sage">15 Hours</div>
+              <div class="font-semibold text-espresso text-sm sm:text-base mt-1">9:00 AM – 12:00 AM</div>
+              <p class="text-xs text-stone mt-1.5">Open daily from morning breakfast to midnight cravings</p>
+            </div>
+            <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-oat text-center shadow-sm hover:shadow-md transition">
+              <div class="font-display text-3xl sm:text-4xl font-bold text-roast">100%</div>
+              <div class="font-semibold text-espresso text-sm sm:text-base mt-1">Hygienic Fresh Kitchen</div>
+              <p class="text-xs text-stone mt-1.5">Strict kitchen hygiene &amp; freshly cooked multi-cuisine plates</p>
+            </div>
+          </div>
+
+          <!-- 7. AUTO-SCROLLING GOOGLE CUSTOMER REVIEWS -->
+          <div class="reveal">
+            <div class="flex items-center justify-between mb-6">
+              <div>
+                <h3 class="font-display text-2xl font-bold text-espresso">What Guests Say on Google</h3>
+                <p class="text-xs sm:text-sm text-stone">Verified diner highlights from Columbus Coffee, Punjagutta</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="rev-prev" type="button" aria-label="Previous Review"
+                        class="w-10 h-10 rounded-full bg-cream border border-oat hover:bg-espresso hover:text-white flex items-center justify-center transition">
+                  &larr;
+                </button>
+                <button id="rev-next" type="button" aria-label="Next Review"
+                        class="w-10 h-10 rounded-full bg-cream border border-oat hover:bg-espresso hover:text-white flex items-center justify-center transition">
+                  &rarr;
+                </button>
+              </div>
+            </div>
+
+            <div id="reviews-carousel" class="flex gap-5 overflow-x-auto no-scrollbar pb-2">
+              <!-- Review Card 1 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "Super cozy atmosphere with warm lighting and genuinely calm vibes right in Punjagutta. Their cold coffee, cheese bites, and pasta are delicious, and the staff makes you feel so welcome!"
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-terracotta/15 text-terracotta font-bold text-xs flex items-center justify-center">SD</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Sai Divya</p>
+                    <p class="text-[11px] text-stone">Local Guide &bull; Hyderabad</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 2 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "Hands down one of my favorite hangout spots in the city. Great music, spotless hygiene, and the multi-cuisine menu has something for everyone—from Thai curries to classic cappuccinos."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-sage/15 text-sage font-bold text-xs flex items-center justify-center">SA</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Sandy</p>
+                    <p class="text-[11px] text-stone">Verified Diner</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 3 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "Booked the Vibe Room for a team discussion and it was completely disturbance-free. Great seating, quick table service, and rich espresso that kept us energized through the whole session."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-roast/15 text-roast font-bold text-xs flex items-center justify-center">AA</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Ayush Agarwalla</p>
+                    <p class="text-[11px] text-stone">Local Guide &bull; Hyderabad</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 4 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "Open till midnight which is a huge plus! The ambience is warm and relaxing, the staff is super polite, and their loaded nachos, burgers, and Lotus Biscoff latte never disappoint."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-amberwarm/20 text-terracotta font-bold text-xs flex items-center justify-center">MS</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Mohd Mohioddin Shaikh</p>
+                    <p class="text-[11px] text-stone">Verified Diner</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 5 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "A wonderful place for family dinners as well as quiet coffee breaks. Everything tastes freshly cooked and hygienic, and the main lounge seating is spacious and very comfortable."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-terracotta/15 text-terracotta font-bold text-xs flex items-center justify-center">CS</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">C. Sudha</p>
+                    <p class="text-[11px] text-stone">Local Guide &bull; Verified Diner</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 6 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "The Cozy Hub is a gem if you want to work peacefully with great coffee on tap. Zero noise from outside, attentive hospitality, and their Pan-Asian bowls are genuinely restaurant-grade."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-sage/15 text-sage font-bold text-xs flex items-center justify-center">SV</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Solomon Evans Veeravalli</p>
+                    <p class="text-[11px] text-stone">Local Guide &bull; Hyderabad</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 7 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "Loved the warm interiors and peaceful vibe. We tried the Veg Alfredo Pasta, crispy corn, and hot chocolate—every dish arrived fresh, hot, and full of flavor. Will definitely return!"
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-roast/15 text-roast font-bold text-xs flex items-center justify-center">SU</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Sujata</p>
+                    <p class="text-[11px] text-stone">Verified Diner</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 8 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "Such an aesthetic, comforting cafe near Punjagutta X Roads. Weekend acoustic music evenings with freshly brewed coffee and cheesecake make it the best unwind spot after a long week."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-amberwarm/20 text-terracotta font-bold text-xs flex items-center justify-center">AM</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Avani Mekala</p>
+                    <p class="text-[11px] text-stone">Local Guide &bull; Hyderabad</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 9 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "Hosted a small birthday get-together in their private room and everything went smoothly. Great food portions, lovely staff coordination, and genuinely cozy lighting for photos."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-terracotta/15 text-terracotta font-bold text-xs flex items-center justify-center">KV</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Keerthi V</p>
+                    <p class="text-[11px] text-stone">Verified Diner</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Review Card 10 -->
+              <article class="review-card w-[290px] sm:w-[340px] flex-none bg-cream p-6 rounded-2xl border border-oat shadow-sm flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between mb-3">
+                    <span class="text-amber-500 text-sm tracking-wider">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="text-[11px] font-semibold text-stone bg-sand px-2.5 py-0.5 rounded-full">Google Review</span>
+                  </div>
+                  <p class="text-sm text-charcoal leading-relaxed">
+                    "A hidden gem right in the center of the city! Whether you drop in for morning smoothie bowls or late-night pizza and cold brew, the quality and warmth stay consistent every single time."
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-oat flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-sage/15 text-sage font-bold text-xs flex items-center justify-center">AS</div>
+                  <div>
+                    <p class="text-xs font-bold text-espresso">Ashi</p>
+                    <p class="text-[11px] text-stone">Local Guide &bull; Verified Diner</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 8. CONCU-INSPIRED DUAL-ROW OPPOSITE SCROLL GALLERY + SOCIAL FOLLOW STRIP -->
+      <section class="py-16 bg-cream overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.22em] text-terracotta">Snapshots From Inside</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-espresso">Life at Columbus Coffee</h2>
+          </div>
+          <!-- Social Media Follow Links -->
+
+           <div class="flex flex-wrap items-center gap-2.5">
+              <span class="text-xs font-semibold text-stone mr-1">Stay Updated:</span>
+              <a href="https://www.instagram.com/columbuscoffee.hyd/" target="_blank" rel="noopener noreferrer"
+                 aria-label="Instagram" title="Instagram"
+               class="px-3.5 py-1.5 rounded-full bg-sand hover:bg-espresso hover:text-white flex items-center justify-center transition hover:-translate-y-0.5"><svg aria-hidden="true" class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+              <a href="https://www.youtube.com/@ColumbusCoffee-TheCozyEatery" target="_blank" rel="noopener noreferrer"
+                 aria-label="YouTube" title="YouTube"
+               class="px-3.5 py-1.5 rounded-full bg-sand hover:bg-terracotta hover:text-white flex items-center justify-center transition hover:-translate-y-0.5"><svg aria-hidden="true" class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+              <a href="https://wa.me/917386122100" target="_blank" rel="noopener noreferrer"
+                 aria-label="WhatsApp" title="WhatsApp"
+               class="px-3.5 py-1.5 rounded-full bg-sand hover:bg-sage hover:text-white flex items-center justify-center transition hover:-translate-y-0.5"><svg aria-hidden="true" class="w-5 h-5 fill-current" viewBox="5 5 14 14"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg></a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                 aria-label="Facebook" title="Facebook"
+               class="px-3.5 py-1.5 rounded-full bg-sand hover:bg-espresso hover:text-white flex items-center justify-center transition hover:-translate-y-0.5"><svg aria-hidden="true" class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg></a>
+            </div>
+        </div>
+
+        <div class="marquee-wrapper space-y-4">
+          <!-- Row 1: Scrolling Left -->
+          <div class="marquee-track-left gap-4">
+            <!-- REPLACE IMAGES: assets/gallery-strip-1..6.jpg -->
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=75" alt="Latte art at Columbus Coffee" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=75" alt="Warm cafe seating" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=75" alt="Wood-fired gourmet pizza" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=500&q=75" alt="Vibe Room collaboration" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=75" alt="Healthy fresh salad bowl" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=75" alt="Freshly brewed coffee cup" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <!-- Duplicate set for seamless loop -->
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=75" alt="Latte art at Columbus Coffee" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=75" alt="Warm cafe seating" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=75" alt="Wood-fired gourmet pizza" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=500&q=75" alt="Vibe Room collaboration" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=75" alt="Healthy fresh salad bowl" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=75" alt="Freshly brewed coffee cup" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+          </div>
+
+          <!-- Row 2: Scrolling Right -->
+          <div class="marquee-track-right gap-4">
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=500&q=75" alt="Pan-Asian stir fry" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="./Images/cozy-hub.png" alt="Cozy Hub quiet workspace" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=75" alt="Gourmet burger platter" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=75" alt="Weekend indie music" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=500&q=75" alt="All-day breakfast toast" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=500&q=75" alt="Warm ambient lighting" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <!-- Duplicate set -->
+            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=500&q=75" alt="Pan-Asian stir fry" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="./Images/cozy-hub.png" alt="Cozy Hub quiet workspace" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=75" alt="Gourmet burger platter" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=500&q=75" alt="Weekend indie music" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=500&q=75" alt="All-day breakfast toast" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+            <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=500&q=75" alt="Warm ambient lighting" class="w-64 h-44 object-cover rounded-2xl shadow-sm" />
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+
+  <!-- ==========================================================================
+       PERSISTENT FOOTER (APPEARS AT BOTTOM OF EVERY PAGE)
+       ========================================================================== -->
+  <footer class="bg-espresso text-cream/90 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-10">
+
+        <!-- Left Side: Exact Address, Google Maps Link, Phone, Email & Socials -->
+        <div class="space-y-4 max-w-lg">
+          <p class="text-sm sm:text-base text-cream/90 leading-relaxed">
+            H.No: 6, G.S Plaza Center Point, Hyderabad Central Mall, 674/1, Cross Road, Punjagutta X Roads, Hyderabad, Telangana 500082
+          </p>
+
+          <div>
+            <a href="https://maps.google.com/?q=H.No:+6,+G.S+Plaza+Center+Point,+Hyderabad+Central+Mall,+674/1,+Cross+Road,+Punjagutta+X+Roads,+Hyderabad,+Telangana+500082"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-terracotta hover:bg-[#9E4114] text-white text-xs font-semibold transition">
+              <span>View on Google Maps</span>
+              <span>&#8599;</span>
+            </a>
+          </div>
+
+          <div class="space-y-1 text-sm">
+            <p>Phone: <a href="tel:+917386122100" class="text-amber-200 hover:underline">+91 7386122100</a></p>
+            <p>Email: <a href="mailto:coffeecolumbus848@gmail.com" class="text-amber-200 hover:underline">coffeecolumbus848@gmail.com</a></p>
+          </div>
+
+          <!-- Social Media Icon Links -->
+          <div class="pt-1 flex items-center gap-3">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/columbuscoffee.hyd/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/917386122100" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-sage flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@ColumbusCoffee-TheCozyEatery" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
+               class="w-10 h-10 rounded-full bg-white/10 hover:bg-terracotta flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: Quick Links -->
+        <div class="md:text-right">
+          <h3 class="font-display text-lg font-bold text-white mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html" data-route="home" class="text-cream/80 hover:text-amber-300 transition">Home</a></li>
+            <li><a href="vibe-room.html" data-route="vibe-room" class="text-cream/80 hover:text-amber-300 transition">Vibe Room</a></li>
+            <li><a href="menu.html" data-route="menu" class="text-cream/80 hover:text-amber-300 transition">Menu</a></li>
+            <li><a href="about-us.html" data-route="about-us" class="text-cream/80 hover:text-amber-300 transition">About Us</a></li>
+            <li><a href="contact.html" data-route="contact" class="text-cream/80 hover:text-amber-300 transition">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================================================
+       JAVASCRIPT: ROUTING, CAROUSEL, CONCU MENU DATA, REVIEWS & SCROLL REVEALS
+       ========================================================================== -->
+  <script src="script.js"></script>
+</body>
+</html>
